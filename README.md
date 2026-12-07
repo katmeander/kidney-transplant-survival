@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Transplant survival
 
 ## Purpose
